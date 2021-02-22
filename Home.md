@@ -1,1 +1,1 @@
-Mettre ici la description textuelle claire et complète  ! 
+Mettre ici la description textuelle claire et complète du projet. 
