@@ -1,4 +1,4 @@
-Notre client propose plusieurs formations et ateliers répartis selon différents axes (l'axe pédagogique, l'axe communication, l'axe TICE, l'axe corps & esprit...). Ce sont des formations et ateliers destinés aux travailleurs (dans le domaine de la formation) qui durent d'une demi journée à 5 jours.
+Notre client propose plusieurs formations et ateliers répartis selon différents axes (l'axe pédagogique, l'axe communication, l'axe TICE (Technologie de l'information et de la communication pour l'enseignement), l'axe corps & esprit...). Ce sont des formations et ateliers destinés aux travailleurs (dans le domaine de la formation) qui durent d'une demi journée à 5 jours.
 
 Notre client souhaite un site répertoriant toutes les formations proposées et les différentes sessions organisées pour ces formations. L'utilisateur devra pouvoir consulter le catalogue des formations dès son arrivée sur le site. Un système de filtres lui permettra de ne sélectionner que les formations qui l'intéressent. Il pourra cliquer sur une formation proposée pour en voir le détail, le programme et les différentes sessions proposées.
 
