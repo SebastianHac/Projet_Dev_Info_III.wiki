@@ -3,6 +3,7 @@ L'utilisateur arrive sur la page d'accueil. Il y a le nom du centre de formation
 ![](https://i.imgur.com/WK52wn9.png)
 
 L'utilisateur clique sur une formation et la description s'affiche en dessous de celle-ci.
+
 ![](https://i.imgur.com/10brzbR.png)
 
 L'utilisateur clique sur le bouton "En savoir plus" et arrive sur la description complète de la formation. 3 onglets lui permettent de parcourir les infos qu'il souhaite voir. A gauche, les différentes sessions planifiées pour cette formation sont affichées. L'utilisateur peut en sélectionner une et cliquer sur le bouton "panier" situé plus bas pour ajouter la session à son panier. Il peut aussi retourner à la liste des formations en cliquant sur le bouton "catalogue" situé à gauche du bouton panier.
