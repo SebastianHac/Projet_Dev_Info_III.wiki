@@ -10,7 +10,7 @@ L'utilisateur clique sur le bouton "En savoir plus" et arrive sur la description
 
 ![](https://i.imgur.com/LF9FJDP.png)
 
-L'utilisateur clique sur le bouton "profil" dans le menu de navigation. Comme il n'est pas encore connecté, il se trouve sur une page avec deux panneaux. Celui de gauche lui permet de se connecter s'il possède déjà un compte. Le panneau de droite lui propose de créer un nouveau compte en cliquant sur le bouton "je m'inscris". Il sera alors redirigé vers un formulaire d'inscription.
+L'utilisateur clique sur le bouton "profil" dans le menu de navigation. Comme il n'est pas encore connecté, il se trouve sur une page avec deux panneaux. Celui de gauche lui permet de se connecter s'il possède déjà un compte. Le panneau de droite lui propose de créer un nouveau compte en cliquant sur le bouton "je crée mon compte". Il sera alors redirigé vers un formulaire d'inscription.
 
 ![](https://i.imgur.com/0fxRVwC.png)
 
