@@ -1,0 +1,1 @@
+FormaForm est le centre de référence dédié à la formation des formateurs et formatrices, porté par les Opérateurs publics de Formation en Belgique francophone. Son offre de service flexible, innovante et sur mesure est reconnue pour sa qualité et sa pertinence ; elle est également accessible à d’autres intervenants de l’insertion professionnelle.
