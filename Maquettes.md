@@ -1,3 +1,5 @@
+## WIP
+
 L'utilisateur arrive sur la page d'accueil. Il y a le nom du centre de formation, un menu de navigation, une bannière, un panneau central avec la liste des formations proposées, un panneau sur la gauche permettant de filtrer la liste des formations et un panneau sur la droite affichant des actualités concernant le centre de formation.
 
 ![](https://i.imgur.com/WK52wn9.png)
