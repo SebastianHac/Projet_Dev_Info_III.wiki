@@ -10,4 +10,4 @@
 
 Les autres frameworks ont leurs avantages également, mais Angular est un choix très pertinent pour le développement frontend."
 
-Justification complète trouvée sur Openclassroom. 
+Justification complète trouvée sur Openclassroom dans le cours sur Angular 
