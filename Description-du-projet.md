@@ -14,8 +14,7 @@ Les formateurs seront aussi enregistrés sur la plateforme et auront accès à t
 - Le TypeScript: ce langage permet un développement beaucoup plus stable, rapide et facile
 - Le framework Ionic: le framework permettant le développement d’applications mobiles multi-plateformes à partir d’une seule base de code utilise 
   Angular.
-- Les autres frameworks ont leurs avantages également, mais Angular est un choix très pertinent pour le développement frontend"
-
+Les autres frameworks ont leurs avantages également, mais Angular est un choix très pertinent pour le développement frontend"
 Justification venant du cours openclassroom sur Angular
 
 
