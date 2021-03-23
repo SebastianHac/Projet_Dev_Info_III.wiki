@@ -6,17 +6,3 @@ L'utilisateur pourra créer un profil sur le site grâce à une adresse mail et 
 
 Les formateurs seront aussi enregistrés sur la plateforme et auront accès à toutes les fonctionnalités auxquelles les utilisateurs enregistrés ont accès. Ils pourront en plus accéder à toutes les sessions de formations qu'ils ont données, qu'ils sont en train de donner et qu'ils ont planifiées. Ils auront accès à plusieurs informations comme le nombre de participants, les informations (nom, prénom...) des stagiaires... Ils pourront aussi valider la participation des stagiaires pour que ceux-ci puissent télécharger leur attestation en fin de formation. Enfin, ils auront accès aux résultats des enquêtes de satisfaction proposées aux stagiaires à chaque fin de formation.
 
-### Justification Frontend
-
-"Il y a plusieurs frameworks JavaScript très populaires : Angular, React, Vue… les autres frameworks marchent très bien, ont beaucoup de succès et sont utilisés sur des sites extrêmement bien fréquentés, React et Vue notamment. Angular présente également un niveau de difficulté légèrement supérieur, car on utilise le TypeScript plutôt que JavaScript pur ou le mélange JS/HTML de React. Les avantages d'Angular ? 
-
-- Angular est géré par Google — il y a donc peu de chances qu’il disparaisse, et l’équipe de développement du framework est excellente.
-- Le TypeScript: ce langage permet un développement beaucoup plus stable, rapide et facile
-- Le framework Ionic: le framework permettant le développement d’applications mobiles multi-plateformes à partir d’une seule base de code utilise Angular.
-
-Les autres frameworks ont leurs avantages également, mais Angular est un choix très pertinent pour le développement frontend".
-
-Justification venant du cours openclassroom sur Angular
-
-
-### Justification Backend 
