@@ -1,9 +1,12 @@
-# Description du client
+# Intitulé
+En tant que formateur je souhaite avoir accès à une liste des participants afin de suivre leur progression.
+
+## Description du client
 « Je souhaite pouvoir voir en un coup d’œil l’avancement des étudiants dans leur formation en cours. Pouvoir voir s’ils ont été suffisamment présent dans le cas où je compte leur délivrer une attestation de suivi. J’aimerais aussi pouvoir répondre individuellement à des questions éventuelles sur ce qui a été vu / sera à voir. Ce qui serait sympa c’est éventuellement une sorte de "task list" pour me tenir au courant des éléments qu’ils ont revus/ qu’ils ont correctement compris. Dans la mesure du possible une fonctionnalité de tris pour pouvoir afficher les participants par formation. La plupart de ses points ne sont pas seulement là pour voir leur progression mais plutôt pour savoir, pour moi, s’il y a certains blocages dans ma formation, si cette dernière n’a pas besoin d’évoluer pour la rendre le plus accessible possible ».
 
 NB : Le client souhaite donc une liste de tickets qui regroupe certaines informations tel que : un compteur de présence, une task list, une section commentaire (individuelle), le nom et prénom de la personne, afin de gérer ses participants.
 
-# En résumé
+## En résumé
 Le formateur doit avoir accès à une liste de tickets sur lesquels seront présent (de gauche à droite) :
 - Nom, prénom, formation suivie
 - Une section commentaire
