@@ -1,3 +1,0 @@
-#Intitulé 
-
-## En résumé 
