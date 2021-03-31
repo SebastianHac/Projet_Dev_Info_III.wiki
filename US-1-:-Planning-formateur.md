@@ -1,4 +1,4 @@
-#Intitulé 
+# Intitulé 
 
 En tant que formateur je souhaite avoir accès à un planning afin d'avoir une vision globale de mes horaires et dates des séances ainsi que les points que je veux aborder
 
