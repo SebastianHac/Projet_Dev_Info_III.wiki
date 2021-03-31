@@ -20,6 +20,7 @@ Avant de pouvoir réaliser cette fonctionnalité, il faudra s’assurer d’une 
 D'autres points sont également intéressants à revoir avant de se mettre au travail, comme :
 * Les checkbox (lien : https://v7.material.angular.io/components/checkbox/overview)
 * Les "comment sections" (lien : https://www.oreilly.com/library/view/mastering-angular-components/9781788293532/866fec62-5d7d-4500-be77-2644d8cd803c.xhtml)
+* Les "cards" (lien : https://v5.material.angular.io/components/grid-list/overview)
 * Les badges (pour notifier le formateur d'un nouveau commentaire, lien : https://www.freakyjolly.com/angular-material-notification-badge-numbers-with-customization-tutorial/#.YGQbYD86-Uk)
 
 Il est aussi nécessaire de bien comprendre l'API mise en place et savoir quelle ressource est nécessaire pour afficher ce que l'on veut.
@@ -28,6 +29,13 @@ Il est aussi nécessaire de bien comprendre l'API mise en place et savoir quelle
 Comme nous utilisons la technologie Angular et que nous développons donc une « single page application », notre liste sera une section de la page. 
 Après s’être enregistré, le client a accès à un menu (sur la gauche) des différentes sections (outils) qu’il va pouvoir utiliser.  Dans ce menu notre 3ème section se trouve être la section « Liste des Participants » qui sera utilisé pour cette liste de tickets. 
 
+## Les tâches
+Afin de réaliser au mieux cette fonctionnalité, je vais la subdiviser en taches chronologiquement pour avoir un fil conducteur (du développement):
+1. Création d'une liste Angular qui récupère les données : Nom, Prénom, Formation ; et ce pour chaque client dans la collection "clients" de la base de donnée.
+2. Création d'une carte (card) par client qui contient les informations vues précédemment
+3. Ajout d'une checklist avec comme intitulé : "à venir".
+4. Ajout d'un bouton avec compteur (côte à côte) qui incrémentera ce compteur de "présence" pour s'assurer de l'assiduité du participant
+5. Ajout d'une section commentaire (avec zone de texte visible)
 
 ***
 Pour plus d'informations concernant la mise en page, consultez le fichier :"US-2 : Maquette".
