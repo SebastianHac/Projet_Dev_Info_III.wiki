@@ -15,7 +15,7 @@ Avant de pouvoir réaliser cette fonctionnalité, il faudra s’assurer d’une 
 (Le lien suivant renseigne sur le sujet : https://v5.material.angular.io/components/list/overview)
 
 D'autres points sont également intéressants à revoir avant de se mettre au travail, comme :
-* Les checkbox ([Lien vers Angular Material])
+* Les checkbox (lien : https://v7.material.angular.io/components/checkbox/overview)
 * Les "comment sections" (lien : https://www.oreilly.com/library/view/mastering-angular-components/9781788293532/866fec62-5d7d-4500-be77-2644d8cd803c.xhtml)
 * Les badges (pour notifier le formateur d'un nouveau commentaire, lien : https://www.freakyjolly.com/angular-material-notification-badge-numbers-with-customization-tutorial/#.YGQbYD86-Uk)
 
