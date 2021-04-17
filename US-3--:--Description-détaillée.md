@@ -13,3 +13,4 @@ Le client doit avoir accès à une page par formations proposées.
 ## Localisation: 
 
 ## Les tâches: 
+Afin de réaliser au mieux cette fonctionnalité, il faudra la subdiviser en taches: 
