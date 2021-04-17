@@ -4,7 +4,7 @@
 En tant que "client" je souhaite pourvoir envoyer "une alerte" par mail afin d'informer mes "étudiants" sur les des éventuels modifications liées au cours .
 
 ## Description client :
-  " Je souhaites, une fois sur la page de la formation, pouvoir contacter tout les étudiants via e-mail."
+  " Je souhaites, une fois sur la page de la formation, pouvoir contacter tous les étudiants via un e-mail, pour les informer sur la bonne tenue ou annulation du cours ou sur une modification de la matière qui sera abordée. Je veux donc que lorsque je clique sur le "bouton contacté" dans la formation les mails des étudiants inscrits soient placés dans la sections destinataires. Je n'aurai plus qu'à écrire mon mail et l'envoyer à tous en un clique.  "
 ## En résumé: 
 
 ## Les prérequis: 
