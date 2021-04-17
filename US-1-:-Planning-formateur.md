@@ -6,8 +6,8 @@ En tant que formateur je souhaite avoir accès à un planning afin d'avoir une v
 
 ## En résumé
 Le formateur doit avoir accès à un calendrier reprenant :
-- La date à laquelle la formation à eu ou aura lieu.
-- L'heure à laquelle la formation à eu ou aura lieu.
+- La date à laquelle la formation a eu ou aura lieu.
+- L'heure à laquelle la formation a eu ou aura lieu.
 - Les sujets abordés durant la formation.
 
 ## Les Prérequis
