@@ -1,11 +1,13 @@
 # Intitulé 
 
-En tant que client je souhaite pourvoir consulter un tableau d'avancement de mes formations afin de savoir où j'en suis dans chaque formation.
+En tant que  je souhaite pourvoir  afin de .
 
-## En résumé 
+## Description client :  
 
-L'utilisateur doit tout d'abord s'identifier en tant que client ("étudiant"), ensuit il ira dans l'onglet "mon compte". 
+## En résumé: 
 
-Celui ci lui donnera accès à toutes les informations le concernant(nom, prénom, âge, email, mot de passe : voir comment gérer cela au niveau sécurité, et un  tableau de progression dans les différentes formations auxquelles il est inscrit . 
+## Les prérequis: 
 
-Si le client ne suit aucune formation (tableau vide ), écrire en dessous de celui-ci un message qui l'invite alors à suivre une formation. 
+## Localisation: 
+
+## Les tâches: 
