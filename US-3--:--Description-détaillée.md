@@ -12,12 +12,12 @@ En tant que "client" je souhaite pourvoir envoyer "une alerte" par mail afin d'i
 * Le formateur n'aura plus qu'a envoyé le mail après l'avoir écrit.  
 
 ## Les prérequis: 
-Avant de réaliser la fonctionnalité, il faudra 
-## Localisation: 
-
-## Les tâches: 
 Afin de réaliser au mieux cette fonctionnalité, il faudra s'assurer de la bonne compréhension de ces différents point: 
 * la récupération de la liste des étudiants dans la db lorsqu'on clique sur le "buton-onglet" (contact)et les placers dans "destinataires"  
 * faire "pop" la fenêtre style gmail en bas à droit de la page.
-* Le formateur n'a plus qu'a écrire son mail et l'envoyer. 
-   
+* faire en sorte que l'email soit envoyé. 
+  
+
+## Localisation: 
+
+## Les tâches: 
