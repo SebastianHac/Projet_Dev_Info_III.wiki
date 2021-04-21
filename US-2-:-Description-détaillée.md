@@ -25,7 +25,8 @@ D'autres points sont également intéressants à revoir avant de se mettre au tr
 
 ### Ressources API
 Il est aussi nécessaire de bien comprendre l'API mise en place et savoir quelle ressource est nécessaire pour afficher ce que l'on veut.
-Il est nécessaires de pouvoir accéder à l'ensemble des documents de la collection client pour en récupérer les informations : Nom, Prénom, Formation, nombre de présence. Il faut également pouvoir modifier le nombre de présence en faisant une "update" (PATCH) des documents à chaque fois que le formateur utilisera le bouton pour incrémenter.
+Il est nécessaires de pouvoir accéder à l'ensemble des documents de la collection client pour en récupérer les informations : Nom, Prénom, Formation, nombre de présence.
+Il faut également pouvoir modifier le nombre de présence en faisant une "update" (PATCH) des documents à chaque fois que le formateur utilisera le bouton pour incrémenter.
 
 ## Localisation
 Comme nous utilisons la technologie Angular et que nous développons donc une « single page application », notre liste sera une section de la page. 
