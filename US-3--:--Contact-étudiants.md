@@ -13,11 +13,10 @@ En tant que "client" je souhaite pourvoir envoyer "une alerte" par mail afin d'i
 
 ## Les prérequis: 
 Afin de réaliser au mieux cette fonctionnalité, il faudra s'assurer de la bonne compréhension de ces différents point: 
-* la récupération de la liste des étudiants dans la db lorsqu'on clique sur le "buton-onglet" (contact)et les placers dans "destinataires"  
-* faire "pop" la fenêtre style gmail en bas à droit de la page.
-* faire en sorte que l'email soit envoyé. 
-  
-
+*Les components angular
+*Les fenêtres pop up et comment les placer sur la page
+*Les messages d'alerte pour confirmer que la tache est bien réalisée ou qu'il y a eu une erreur (de type: message envoyé/erreur message non envoyé)  
+ 
 ## Localisation: 
 
 ## Les tâches: 
