@@ -24,6 +24,7 @@ D'autres points sont également intéressants à revoir avant de se mettre au tr
 * Les badges (pour notifier le formateur d'un nouveau commentaire, lien : https://www.freakyjolly.com/angular-material-notification-badge-numbers-with-customization-tutorial/#.YGQbYD86-Uk)
 
 Il est aussi nécessaire de bien comprendre l'API mise en place et savoir quelle ressource est nécessaire pour afficher ce que l'on veut.
+Il est nécessaires de 
 
 ## Localisation
 Comme nous utilisons la technologie Angular et que nous développons donc une « single page application », notre liste sera une section de la page. 
