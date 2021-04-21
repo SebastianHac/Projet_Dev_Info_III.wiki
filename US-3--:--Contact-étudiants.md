@@ -13,9 +13,10 @@ En tant que "client" je souhaite pourvoir envoyer "une alerte" par mail afin d'i
 
 ## Les prérequis: 
 Afin de réaliser au mieux cette fonctionnalité, il faudra s'assurer de la bonne compréhension de ces différents point: 
-*Les components angular
-*Les fenêtres pop up et comment les placer sur la page
-*Les messages d'alerte pour confirmer que la tache est bien réalisée ou qu'il y a eu une erreur (de type: message envoyé/erreur message non envoyé)  
+* Les components angular
+* Récupération de données dans la db et intégration au site en un clique (lorsqu'on clique sur contact import des mails de tout les étudiants dans la partie "destinataire" du mail) 
+* Les fenêtres pop up et comment les placer sur la page
+* Les messages d'alerte pour confirmer que la tache est bien réalisée ou qu'il y a eu une erreur (de type: message envoyé/erreur message non envoyé)  
  
 ## Localisation: 
 
