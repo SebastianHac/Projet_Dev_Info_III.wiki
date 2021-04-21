@@ -40,13 +40,13 @@ Afin de réaliser au mieux cette fonctionnalité, je vais la subdiviser en tache
 5. Ajout d'une section commentaire (avec zone de texte visible)
 
 ## Les critères d'acceptation
-La fonctionnalité sera admise comme étant complète dès lors que :
-le formateur a bien une liste de TOUS ses étudiants (récupéré depuis la DB)
-le formateur peut visualiser ses "apprentis" (Nom, Prénom, Formation) ainsi que le nombre de fois où ils ont été présent
-le formateur peut filtrer les participants
-le formateur peut accéder à la tasklist de chaque étudiant et peut visualiser facilement qui est à jour 
-l'utilisateur a accès à la section commentaire et peut l'afficher sur le site à l'aide d'un bouton
-le formateur arrive à répondre aux commentaires et à utiliser cette section facilement
+* la fonctionnalité sera admise comme étant complète dès lors que :
+* le formateur a bien une liste de TOUS ses étudiants (récupéré depuis la DB)
+* le formateur peut visualiser ses "apprentis" (Nom, Prénom, Formation) ainsi que le nombre de fois où ils ont été présent
+* le formateur peut filtrer les participants
+* le formateur peut accéder à la tasklist de chaque étudiant et peut visualiser facilement qui est à jour 
+* l'utilisateur a accès à la section commentaire et peut l'afficher sur le site à l'aide d'un bouton
+* le formateur arrive à répondre aux commentaires et à utiliser cette section facilement
 
 ***
 Pour plus d'informations concernant la mise en page, consultez le fichier :"US-2 : Maquette".
