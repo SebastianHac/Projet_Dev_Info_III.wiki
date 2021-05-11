@@ -2,7 +2,7 @@
 
 ## site petsitting 
 
-
+Un site de mise en relation entre particulier pour la garde d'animaux de compagnies. 
 
 ## site formation  
 Notre client souhaite un site répertoriant toutes les formations proposées et les différentes sessions organisées pour ces formations. L'utilisateur devra pouvoir consulter le catalogue des formations dès son arrivée sur le site. Un système de filtres lui permettra de ne sélectionner que les formations qui l'intéressent. Il pourra cliquer sur une formation proposée pour en voir le détail, le programme et les différentes sessions proposées.
